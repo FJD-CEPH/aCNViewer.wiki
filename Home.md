@@ -10,7 +10,7 @@
 
 * Test data set snpArrays250k_sty.tar.gz: https://drive.google.com/file/d/0B9ZcXWVM-9y1SDktTTBjVVd1ZVk/view?usp=sharing
 
-* Python with version ≥ 2.5
+* Python with version *≥* 2.5
 
 
 ## Tests:
